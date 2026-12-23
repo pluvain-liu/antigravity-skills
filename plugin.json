@@ -1,0 +1,6 @@
+{
+  "name": "claude-migrated",
+  "displayName": "Claude Code Migrated Skills & Agents",
+  "version": "1.0.0",
+  "description": "Skills and subagents migrated from Claude Code: ocr, frontend-design, skill-creator, code-review, feature-dev, and code-simplifier."
+}

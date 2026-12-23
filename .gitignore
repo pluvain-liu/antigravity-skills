@@ -1,0 +1,21 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache (skill-creator scripts)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Temporary / local artifacts
+*.log
+*.tmp
+.env
+.env.*
+
+# Editor settings
+.vscode/
+.idea/
